@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CINEMAX — Contato</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <style>
+    .contact-section {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 8rem 2rem 4rem;
+    }
+    .contact-box {
+      width: 100%;
+      max-width: 580px;
+    }
+    .contact-box .hero-tag { margin-bottom: 1rem; }
+    .contact-box h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2.5rem, 6vw, 4.5rem);
+      font-weight: 900;
+      color: #f5edd6;
+      line-height: 1.1;
+      margin-bottom: 0.5rem;
+    }
+    .contact-box h1 em { color: var(--gold); font-style: italic; }
+    .contact-desc {
+      color: var(--text);
+      font-style: italic;
+      font-size: 1.1rem;
+      margin-bottom: 3rem;
+    }
+    .form-group {
+      margin-bottom: 1.5rem;
+    }
+    label {
+      display: block;
+      font-size: 0.78rem;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 0.5rem;
+    }
+    input, textarea {
+      width: 100%;
+      background: var(--dark2);
+      border: 1px solid rgba(201,168,76,0.25);
+      color: #f5edd6;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1rem;
+      padding: 0.9rem 1.2rem;
+      border-radius: 2px;
+      outline: none;
+      transition: border-color 0.3s;
+    }
+    input:focus, textarea:focus { border-color: var(--gold); }
+    textarea { resize: vertical; min-height: 130px; }
+    .btn-send {
+      margin-top: 1rem;
+      width: 100%;
+      padding: 1rem;
+      background: transparent;
+      border: 1px solid var(--gold);
+      color: var(--gold);
+      font-family: 'Playfair Display', serif;
+      font-size: 1rem;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: background 0.3s, color 0.3s;
+    }
+    .btn-send:hover { background: var(--gold); color: var(--dark); }
+    .back-link {
+      display: inline-block;
+      margin-top: 2rem;
+      font-size: 0.85rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--text);
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+    .back-link:hover { color: var(--gold); }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo">✦ CINEMAX</div>
+    <div class="nav-links">
+      <a href="index.html">Início</a>
+      <a href="contato.html" class="active">Contato</a>
+    </div>
+  </nav>
+
+  <section class="contact-section">
+    <div class="contact-box">
+      <p class="hero-tag">— Fale Comigo</p>
+      <h1>Entre em <em>Contato</em></h1>
+      <p class="contact-desc">Tem uma indicação de filme ou quer conversar sobre cinema?</p>
+
+      <form>
+        <div class="form-group">
+          <label for="nome">Nome</label>
+          <input type="text" id="nome" placeholder="Seu nome completo" />
+        </div>
+        <div class="form-group">
+          <label for="email">E-mail</label>
+          <input type="email" id="email" placeholder="seu@email.com" />
+        </div>
+        <div class="form-group">
+          <label for="mensagem">Mensagem</label>
+          <textarea id="mensagem" placeholder="Escreva sua mensagem aqui..."></textarea>
+        </div>
+        <button type="submit" class="btn-send">Enviar Mensagem</button>
+      </form>
+
+      <a href="index.html" class="back-link">← Voltar à vitrine</a>
+    </div>
+  </section>
+
+</body>
+</html>
